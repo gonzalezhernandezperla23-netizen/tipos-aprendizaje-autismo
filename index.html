@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Tipos de Aprendizajes — Tipos de Autismos</title>
+
+<!-- Fuente -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* =============== */
+/* PALETA GENERAL  */
+/* =============== */
+:root{
+  --bg1: #0f172a;
+  --bg2: #0b1220;
+  --glass: rgba(255,255,255,0.06);
+  --soft: rgba(255,255,255,0.03);
+  --accent: #6EE7B7;
+  --accent2: #7DD3FC;
+  --text: #e6eef8;
+  --muted: #b8c6d6;
+}
+
+/* RESET */
+*{box-sizing:border-box;margin:0;padding:0}
+
+/* BODY */
+body{
+  background: linear-gradient(135deg, var(--bg1), var(--bg2));
+  font-family: "Poppins", sans-serif;
+  color: var(--text);
+  padding: 40px;
+  min-height: 100vh;
+}
+
+/* Container */
+.container{
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header */
+.header{
+  display:flex;
+  gap:20px;
+  margin-bottom:30px;
+  align-items:center;
+}
+
+.logo{
+  width:60px;height:60px;
+  background:linear-gradient(135deg, var(--accent), var(--accent2));
+  display:flex;justify-content:center;align-items:center;
+  border-radius:12px;
+  font-weight:700;
+  color:#052c2b;
+  font-size:22px;
+  box-shadow:0 6px 15px rgba(0,0,0,0.4);
+}
+
+/* Grid principal */
+.grid{
+  display:grid;
+  grid-template-columns: 1fr 380px;
+  gap:25px;
+}
+
+/* Tarjetas */
+.card{
+  background: var(--soft);
+  padding:20px;
+  border-radius:12px;
+  border:1px solid rgba(255,255,255,0.04);
+  box-shadow:0 6px 20px rgba(0,0,0,0.4);
+}
+
+/* Secciones */
+.card h2{
+  margin-bottom:10px;
+}
+
+.card p{
+  color:var(--muted);
+  margin-bottom:12px;
+  line-height:1.5;
+}
+
+/* Cuadricula autismo */
+.autism-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:12px;
+}
+
+.autism{
+  background: var(--glass);
+  padding:14px;
+  border-radius:10px;
+  border:1px solid rgba(255,255,255,0.05);
+  transition:.3s ease;
+}
+
+.autism:hover{
+  transform: translateY(-6px);
+  box-shadow:0 12px 25px rgba(0,0,0,0.4);
+}
+
+/* FORMULARIO */
+form label{
+  font-size:13px;
+  color:var(--muted);
+}
+
+input,select,textarea{
+  width:100%;
+  padding:10px;
+  border-radius:8px;
+  border:1px solid rgba(255,255,255,0.06);
+  background:var(--soft);
+  color:var(--text);
+  margin-bottom:12px;
+}
+
+textarea{resize:none}
+
+.btn{
+  background:linear-gradient(90deg,var(--accent),var(--accent2));
+  padding:10px 14px;
+  border:none;
+  border-radius:10px;
+  color:#042027;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* Videos */
+.video-thumb{
+  background:var(--glass);
+  padding:10px;
+  border-radius:8px;
+  margin-bottom:10px;
+  border:1px solid rgba(255,255,255,0.04);
+}
+
+.video-thumb a{
+  color:var(--accent2);
+  text-decoration:none;
+}
+
+/* Animación */
+.float-blob{
+  width:180px;
+  height:180px;
+  border-radius:50%;
+  position:absolute;
+  background:linear-gradient(135deg,var(--accent2),var(--accent));
+  opacity:0.15;
+  filter:blur(35px);
+  right:-20px;
+  top:-20px;
+  animation:float 6s infinite ease-in-out;
+}
+
+@keyframes float{
+  0%{transform:translateY(0)}
+  50%{transform:translateY(-15px)}
+  100%{transform:translateY(0)}
+}
+
+/* Responsive */
+@media (max-width:900px){
+  .grid{
+    grid-template-columns:1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="logo">TA</div>
+    <div>
+      <h1>Tipos de Aprendizajes — Tipos de Autismos</h1>
+      <p style="color:var(--muted)">Página integradora con CSS, animación y formulario.</p>
+    </div>
+  </div>
+
+  <div class="grid">
+
+    <!-- COLUMNA IZQUIERDA -->
+    <main class="card">
+      <section>
+        <h2>¿Que es el autismo?</h2>
+        <p>Es una condición del neurodesarrollo que afecta la comunicación social y la interacción, junto con patrones de comportamiento, intereses o actividades restringidos y repetitivos, y diferencias en el procesamiento sensorial</strong>.</p>
+      </section>
+
+      <!-- AUTISMO -->
+      <section style="position:relative;margin-top:20px;">
+        <div class="float-blob"></div>
+        <h2>Tipos de Autismos</h2>
+        <div class="autism-grid">
+
+          <div class="autism">
+            <h3>Autismo Clásico</h3>
+            <small>Es una condición del neurodesarrollo que afecta la comunicación social y presenta patrones de comportamiento restringidos o repetitivos, con dificultades para interactuar y desarrollar habilidades sociales.</small><br><br>
+            <a href="https://youtu.be/QzyAYx61z0k?si=Wu70YfPiNfJxN7Q7" target="_blank" style="color:var(--accent2)">Ver video</a>
+          </div>
+
+          <div class="autism">
+            <h3>Asperger</h3>
+            <small>Es una condición neurobiológica que afecta la interacción social y comunicación, caracterizada por dificultades para entender señales sociales (ironía, metáforas) y patrones de comportamiento e intereses restringidos, pero sin discapacidad intelectual ni retraso significativo del lenguaje, permitiendo a veces habilidades excepcionales, y para lo que sirve es para entender estas diferencias y aplicar apoyos para una mejor integración.</small><br><br>
+            <a href="https://youtu.be/xUTO3JBYEkw?si=JfS_1kUCotNK3XQP"_blank" style="color:var(--accent2)">Ver video</a>
+          </div>
+
+          <div class="autism">
+            <h3>TGD No Especificado</h3>
+            <small>Sirve como diagnóstico para personas con retrasos significativos en comunicación y habilidades sociales, pero que no cumplen todos los criterios para autismo clásico o Asperger.</small><br><br>
+            <a href="https://youtu.be/jMcwz0V8gvE?si=YpX9Avha4BdaBSfp" target="_blank" style="color:var(--accent2)">Ver video</a>
+          </div>
+
+          <div class="autism">
+            <h3>Alto Funcionamiento</h3>
+            <small>Describe a personas con inteligencia y lenguaje promedio o superior, pero con dificultades sociales y de comportamiento, como entender el sarcasmo o señales no verbales, y rutinas fijas; sirve para identificar necesidades de apoyo leve, enfocado en terapia (TCC, ocupacional) para mejorar habilidades sociales, cognitivas y la independencia, permitiéndoles prosperar en la vida diaria, aunque requieran apoyo para navegar desafíos sociales y sensoriales único.</small><br><br>
+            <a href="https://youtu.be/sihDHfkJ_R8?si=euP_OYC9FcFP-mrX" target="_blank" style="color:var(--accent2)">Ver video</a>
+          </div>
+
+          <div class="autism">
+            <h3>Autismo en Mujeres</h3>
+            <small>Se presenta de forma más sutil y diferente a los estereotipos masculinos, a menudo resultando en diagnósticos tardíos, ya que suelen desarrollar estrategias de "camuflaje" o enmascaramiento social, mostrando habilidades conversacionales aparentes pero con dificultades subyacentes en la reciprocidad, intereses restringidos .</small><br><br>
+            <a href="https://youtu.be/o5_Orobcl9c?si=dlR7V2D1MOlc7Dfl" target="_blank" style="color:var(--accent2)">Ver video</a>
+          </div>
+
+          <div class="autism">
+            <h3>Comorbilidades</h3>
+            <small>Presencia de dos o más enfermedades, trastornos o condiciones médicas que ocurren simultáneamente en una misma persona, a menudo interactuando entre sí o compartiendo factores de riesgo.</small><br><br>
+            <a href="https://youtu.be/CXGVxQpbn08?si=aPydPcq4UkbjYpfu" target="_blank" style="color:var(--accent2)">Ver video</a>
+          </div>
+
+          <div class="autism">
+            <h3>Intervenciones</h3>
+            <small>Incluyen diversas terapias (conductual, del habla, ocupacional) para desarrollar habilidades, junto con enfoques tempranos y una colaboración familiar clave para el éxito. Los programas se centran en el desarrollo de habilidades sociales, de comunicación y de vida diaria, además de ayudar a manejar conductas desafiantes y el estrés, adaptándose a las necesidades individuales de cada persona.</small><br><br>
+            <a href="https://youtu.be/OEK-AAvIIhs?si=LHn1Ujw4dakhMFGg" target="_blank" style="color:var(--accent2)">Ver video</a>
+          </div>
+      </section>
+         <h2>¿Que es el aprendizaje?</h2>
+        <p>El aprendizaje es el proceso fundamental por el cual adquirimos, modificamos o reforzamos conocimientos, habilidades, conductas y valores a través de la experiencia</p>
+      </section>
+
+      <!-- AUTISMO -->
+      <section style="position:relative;margin-top:20px;">
+        <div class="float-blob"></div>
+<h2>Tipos de Aprendizajes</h2>
+        <div class="autism-grid">
+
+          <div class="autism">
+            <h3>👁️Aprendizaje  Visual</h3>
+            <small>Basado en imágenes, colores, mapas mentales y gráficos. Las personas visuales aprenden mejor viendo.</small><br><br>
+            <a href="https://youtu.be/OCQ4KDn5gAE?si=wORw8W7FwsqOFqZF" target="_blank" style="color:var(--accent2)">Ver video</a>
+          </div>
+
+          <div class="autism">
+            <h3>👂 Aprendizaje Auditivo</h3>
+            <small>Se aprende escuchando: explicaciones, música, grabaciones o lecturas en voz alta.</small><br><br>
+            <a href="https://youtu.be/3XFX9UMooyA?si=6Zf0fVu0Xa9dXT7r" target="_blank" style="color:var(--accent2)">Ver video</a>
+          </div>
+
+          <div class="autism">
+            <h3>✋ Aprendizaje Kinestésico</h3>
+            <small>Se requiere movimiento, manipular objetos, actividades físicas o experiencias prácticas.</small><br><br>
+            <a href="https://youtu.be/IoH97PYq0XQ?si=tdi74kjqsaKhpTV2" target="_blank" style="color:var(--accent2)">Ver video</a>
+          </div>
+
+          <div class="autism">
+            <h3> Aprendizaje Social</h3>
+            <small>Aprendizaje mediante interacción, trabajo en equipo y conversaciones.</small><br><br>
+            <a href=https://youtu.be/dkNKBoCcyqw?si=7J7Z44SI5Gj8NGMr" target="_blank" style="color:var(--accent2)">Ver video</a>
+          </div>
+
+          <div class="autism">
+            <h3>🧘 Aprendizaje Solitario</h3>
+            <small>Se aprende mejor trabajando solo, reflexionando y organizando información personalmente.</small><br><br>
+            <a href="https://youtu.be/aMbjnbJyTgM?si=jBV8A9fQhcqKFE4y" target="_blank" style="color:var(--accent2)">Ver video</a>
+          </div>
+
+          <div class="autism">
+            <h3>Aprendizaje Lógico</h3>
+            <small>Se basa en números, patrones, razonamientos y relaciones causa-efecto.</small><br><br>
+            <a href="https://youtu.be/byx__nX9XP4?si=IMGO6Qxp_67SlKSd" target="_blank" style="color:var(--accent2)">Ver video</a>
+          </div>
+
+        </div>
+      </section>
+
+
+      
+    </main>
+
+    <!-- COLUMNA DERECHA -->
+    <aside class="card">
+      <h2>Formulario</h2>
+
+      <form>
+
+        <label>Nombre completo</label>
+        <input type="text" placeholder="Tu nombre">
+
+        <label>Correo</label>
+        <input type="email" placeholder="correo@ejemplo.com">
+
+        <label>Edad</label>
+        <input type="number">
+
+        <label>Ciudad / País</label>
+        <input type="text">
+
+        <label>Relación con la persona</label>
+        <select>
+          <option>Padre/Madre</option>
+          <option>Familiar</option>
+          <option>Maestro</option>
+          <option>Estudiante</option>
+        </select>
+
+        <label>Tipo de diagnóstico</label>
+        <select>
+          <option>Autismo clásico</option>
+          <option>Asperger</option>
+          <option>Sin diagnóstico</option>
+        </select>
+
+        <label>Nivel de severidad</label>
+        <select>
+          <option>Leve</option>
+          <option>Moderado</option>
+          <option>Severo</option>
+        </select>
+
+        <label>Intereses o Necesidades</label>
+        <input type="text" placeholder="Ej: comunicación, conducta">
+
+        <label>Comentarios</label>
+        <textarea rows="3"></textarea>
+
+        <label><input type="checkbox"> Acepto recibir información</label>
+        <br><br>
+
+        <button class="btn">Enviar</button>
+
+      </form>
+    </aside>
+
+  </div>
+</div>
+
+</body>
+</html>
